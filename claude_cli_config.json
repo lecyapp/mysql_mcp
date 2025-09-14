@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "node",
+      "args": ["/opt/Projects/mcp/dist/index.js"],
+      "env": {}
+    }
+  }
+}
